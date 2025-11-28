@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Elite Motors - Car Dealership</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Elite <span>Motors</span></div>
+      <nav class="nav">
+        <a href="#hero">Home</a>
+        <a href="#cars">Available Cars</a>
+        <a href="#offers">Offers & Finance</a>
+        <a href="#why">Why Elite Motors</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-gold">Book a showroom visit</a>
+    </div>
+  </header>
+  <!-- Hero -->
+  <section id="hero" class="hero reveal-on-scroll">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Your new car starts here.</h1>
+        <p>
+          Elite Motors is a premium dealership in Riyadh specializing in
+          brand-new agency cars with exclusive offers and flexible finance.
+        </p>
+        <div class="hero-actions">
+          <a href="#cars" class="btn btn-gold">Browse cars now</a>
+          <a href="#contact" class="btn btn-outline">Talk to a sales advisor</a>
+        </div>
+        <div class="hero-meta">
+          <span>Riyadh, Saudi Arabia</span>
+          <span>Open Sat–Thu · 9:00–22:00</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-car"></div>
+          <div class="hero-card-info">
+            <img src="images/5.jpg" alt="Flagship luxury sedan" />
+            <h3>Flagship Luxury Sedan</h3>
+            <p>Starting from 189,000 SAR · 0 km · Automatic</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter -->
+  <section class="search-section reveal-on-scroll">
+    <div class="container">
+      <h2>Find your perfect car</h2>
+      <form class="filters" id="filters">
+        <div class="filter-group">
+          <label for="price">Max price (SAR)</label>
+          <input type="number" id="price" placeholder="250000" />
+        </div>
+        <div class="filter-group">
+          <label for="model">Model</label>
+          <input type="text" id="model" placeholder="e.g. SUV, Sedan..." />
+        </div>
+        <div class="filter-group">
+          <label for="year">Min year</label>
+          <input type="number" id="year" placeholder="2021" />
+        </div>
+        <div class="filter-group">
+          <label for="fuel">Fuel</label>
+          <select id="fuel">
+            <option value="">Any</option>
+            <option value="petrol">Petrol</option>
+            <option value="diesel">Diesel</option>
+            <option value="hybrid">Hybrid</option>
+            <option value="electric">Electric</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="transmission">Transmission</label>
+          <select id="transmission">
+            <option value="">Any</option>
+            <option value="automatic">Automatic</option>
+            <option value="manual">Manual</option>
+          </select>
+        </div>
+        <div class="filter-actions">
+          <button type="button" class="btn btn-gold" id="applyFilters">
+            Apply filters
+          </button>
+          <button type="button" class="btn btn-outline" id="resetFilters">
+            Reset
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+<section class="promo-section reveal-on-scroll">
+  <div class="container">
+    <div class="promo-media-row">
+      <!-- الفيديو يسار -->
+      <div class="promo-video">
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/VIDEO_ID"
+            https://www.youtube.com/watch?v=
+            title="Elite Motors promo video"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- الصورة يمين -->
+      <div class="promo-image">
+        <img src="images/15.jpg" alt="Elite Motors showroom and cars" />
+      </div>
+    </div>
+
+    <!-- النص + زر تحتهم -->
+    <div class="promo-text">
+      <h2>Experience Elite Motors</h2>
+      <p>
+        Discover our latest agency cars, premium showroom experience, and
+        flexible finance options tailored for drivers in Riyadh.
+      </p>
+      <a href="#cars" class="btn btn-gold">Buy now</a>
+    </div>
+  </div>
+</section>
+
+  <!-- Cars -->
+  <section id="cars" class="cars-section reveal-on-scroll">
+    <div class="container">
+      <h2>Available cars</h2>
+      <div id="carsGrid" class="cars-grid"></div>
+    </div>
+  </section>
+
+  <!-- Offers -->
+  <<section id="offers" class="offers-section reveal-on-scroll">
+  <div class="container">
+    <h2>Finance & installment offers</h2>
+    <div class="offers-grid">
+      <div class="card reveal-on-scroll">
+        <div class="card-icon">
+          <img src="images/19.jpg" alt="Finance plan" />
+        </div>
+        <h3>Up to 5 years finance</h3>
+        <p>
+          Spread your payments over flexible plans tailored to your budget with
+          leading Saudi banks.
+        </p>
+      </div>
+      <div class="card reveal-on-scroll">
+        <div class="card-icon">
+          <img src="images/17.jpg" alt="Low down payment" />
+        </div>
+        <h3>Low down payment</h3>
+        <p>
+          Competitive down payments on selected models, with special promotions
+          during seasons.
+        </p>
+      </div>
+      <div class="card reveal-on-scroll">
+        <div class="card-icon">
+          <img src="images/16.jpg" alt="Fast approval" />
+        </div>
+        <h3>Fast approval</h3>
+        <p>
+          Fast, transparent finance approval with minimal paperwork and
+          dedicated advisors.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+ <!-- Top Slider -->
+  <section class="top-slider reveal-on-scroll">
+    <div class="container">
+      <div class="slider-track">
+        <div class="slide-img">
+          <img src="images/12.jpg" alt="Luxury car night shot" />
+        </div>
+        <div class="slide-img">
+          <img src="images/5.jpg" alt="Car showroom lights" />
+        </div>
+        <div class="slide-img">
+          <img src="images/4.jpg" alt="Premium SUV front view" />
+        </div>
+        <div class="slide-img">
+          <img src="images/6.jpg" alt="Car interior dashboard" />
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Why -->
+<section id="why" class="why-section reveal-on-scroll">
+  <div class="container">
+    <h2>Why choose Elite Motors?</h2>
+    <div class="why-grid">
+      <div class="card reveal-on-scroll">
+        <div class="card-icon">
+          <img src="images/14.jpg" alt="Agency cars" />
+        </div>
+        <h3>Brand-new agency cars only</h3>
+        <p>No used cars, only new agency vehicles with full documentation.</p>
+      </div>
+      <div class="card reveal-on-scroll">
+        <div class="card-icon">
+          <img src="images/13.jpg" alt="Warranty" />
+        </div>
+        <h3>Official warranty</h3>
+        <p>Dealer-backed warranty and after‑sales service for peace of mind.</p>
+      </div>
+      <div class="card reveal-on-scroll">
+        <div class="card-icon">
+          <img src="images/12.jpg" alt="Advisors" />
+        </div>
+        <h3>Expert advisors</h3>
+        <p>Sales team with deep knowledge of the Saudi market and needs.</p>
+      </div>
+      <div class="card reveal-on-scroll">
+        <div class="card-icon">
+          <img src="images/11.jpg" alt="Process" />
+        </div>
+        <h3>Fast, transparent process</h3>
+        <p>From test drive to delivery, everything is clear and efficient.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Reviews -->
+<section id="reviews" class="reviews-section reveal-on-scroll">
+  <div class="container">
+    <h2>What our customers say</h2>
+    <div class="reviews-grid">
+      <div class="card reveal-on-scroll">
+        <div class="review-avatar">
+          <img src="images/200.jpg" alt="Ahmed" />
+        </div>
+        <p>
+          “Smooth experience from start to finish. Great team and excellent
+          finance options.”
+        </p>
+        <span>Ahmed · Riyadh</span>
+      </div>
+      <div class="card reveal-on-scroll">
+        <div class="review-avatar">
+          <img src="images/30.jpg" alt="Faisal" />
+        </div>
+        <p>
+          “High‑end showroom vibe and very professional staff. Highly
+          recommended.”
+        </p>
+        <span>Faisal · Khobar</span>
+      </div>
+      <div class="card reveal-on-scroll">
+        <div class="review-avatar">
+          <img src="images/41.jpg" alt="Nouf" />
+        </div>
+        <p>
+          “Found exactly the model I wanted with a flexible payment plan.”
+        </p>
+        <span>Nouf · Jeddah</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section reveal-on-scroll">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2>Visit us in Riyadh</h2>
+        <p>
+          Elite Motors showroom in Riyadh, Saudi Arabia. Contact us to book a
+          visit, test drive, or get a personalized finance offer.
+        </p>
+        <ul>
+          <li>Phone: +966 5 0000 0000</li>
+          <li>WhatsApp: +966 5 0000 0000</li>
+          <li>Email: info@elitemotors.sa</li>
+          <li>Sat–Thu · 9:00–22:00</li>
+        </ul>
+        <div class="map-placeholder">
+  <h3>Our showroom location</h3>
+  <p>
+    King Abdulaziz Road,<br>
+    Al Aziziyah District,<br>
+    Riyadh 14514, Saudi Arabia
+  </p>
+  <iframe
+    src="https://www.google.com/maps?q=King+Abdulaziz+Road,+Al+Aziziyah,+Riyadh+14514,+Saudi+Arabia&output=embed"
+    width="100%"
+    height="260"
+    style="border:0; border-radius: 18px; margin-top: 0.75rem;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
+
+      </div>
+      <div class="contact-form-card">
+        <h3>Send us a request</h3>
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" placeholder="Your name" required />
+          </label>
+          <label>
+            Mobile
+            <input type="tel" placeholder="+966..." required />
+          </label>
+          <label>
+            Preferred car
+            <input type="text" placeholder="Model / segment" />
+          </label>
+          <label>
+            Message
+            <textarea placeholder="Tell us what you’re looking for"></textarea>
+          </label>
+          <button type="submit" class="btn btn-gold">Send request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© Elite Motors Riyadh – All rights reserved.</div>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp floating button -->
+  <a href="https://wa.me/966500000000" class="whatsapp-float" target="_blank">
+    WhatsApp
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
